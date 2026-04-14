@@ -1,0 +1,17 @@
+{
+  "name": "ledokol-devkit-lite",
+  "version": "1.0.0",
+  "description": "8 coding skills as MCP tools for LM Studio. Lite edition - no API calls, optimized for small models.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["lmstudio", "mcp", "skills", "code-review", "local-llm", "small-models"],
+  "author": "Ledokol",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.0"
+  }
+}
